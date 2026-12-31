@@ -898,7 +898,7 @@ func isHoconNewline(r rune) bool { return r == '\n' }
 // includes the backtick itself — S8.1, xx.hocon#68; `isUnquotedSubstChar`
 // already rejected '`' inside ${...} path segments, this closes the same gap
 // for ordinary unquoted strings.
-const unquotedForbidden = "$\"{}[]:=,+#\\^?!@*&`"
+const unquotedForbidden = "$\"{}[]:=,+#\\^?!*&`"
 
 func isUnquotedForbidden(ch rune) bool {
 	return isHoconWhitespace(ch) || strings.ContainsRune(unquotedForbidden, ch)
