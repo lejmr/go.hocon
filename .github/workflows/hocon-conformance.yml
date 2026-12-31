@@ -8,7 +8,7 @@ name: HOCON conformance
 # badge reads it.
 on:
   push:
-    branches: [develop]
+    branches: [develop, conformance-ci-badge-preview]
   pull_request:
 
 permissions:
